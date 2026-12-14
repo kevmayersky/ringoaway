@@ -1,0 +1,21 @@
+{
+  "name": "ringoaway",
+  "version": "0.1.0",
+  "description": "Open tools for tailor-made notched music for tonal tinnitus: the notch filter (with optional edge lift and rebalance), a guided pitch match, the trials' stop rule, golden test vectors, and a Swift package.",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/kevmayersky/ringoaway.git" },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist", "src", "Sources/RingoAway/Resources/hearing-notch-golden.json", "LICENSE", "README.md"],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "test": "node --import tsx --test test/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "golden": "tsx scripts/generate-golden.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
